@@ -1,0 +1,8 @@
+{
+  "modDir": "../Contents/mods/TransmogKeepUnlocks",
+  "packageDir": "../Contents",
+  "runAll": ["death"],
+  "modSets": { "default": [] },
+  "failOnModErrors": true,
+  "allowedErrors": []
+}

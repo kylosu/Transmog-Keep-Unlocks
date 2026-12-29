@@ -1,0 +1,8 @@
+name=Transmog Keep Unlocks
+id=TransmogKeepUnlocks
+author=kylosu
+description=Keeps your unlocked Simple Transmog looks and saved outfits when you die. Your next character in the same world gets them back. Needs Simple Transmog, listed here as Pioneer - Transmog.
+require=\SurvivorTransmog
+loadModAfter=\SurvivorTransmog
+modversion=0.1.0
+versionMin=42.23.0
